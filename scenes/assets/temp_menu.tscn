@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://btccvdt0mr3uh"]
+
+[ext_resource type="Texture2D" uid="uid://je4lyyywvp4j" path="res://scenes/assets/menu.png" id="1_5sgqu"]
+[ext_resource type="Theme" uid="uid://bygg8id15j4i0" path="res://new_theme.tres" id="2_h273h"]
+
+[node name="TempMenu" type="Node2D" unique_id=961664821]
+
+[node name="Menu" type="Sprite2D" parent="." unique_id=187790537]
+texture_filter = 1
+position = Vector2(321, 180)
+texture = ExtResource("1_5sgqu")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=681608102]
+offset_left = 114.0
+offset_top = 148.0
+offset_right = 343.0
+offset_bottom = 294.0
+size_flags_horizontal = 8
+size_flags_vertical = 4
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=711611636]
+texture_filter = 1
+custom_minimum_size = Vector2(175, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+theme = ExtResource("2_h273h")
+text = "Play"
+alignment = 2
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=581610980]
+texture_filter = 1
+custom_minimum_size = Vector2(175, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+theme = ExtResource("2_h273h")
+text = "Options"
+alignment = 2
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=1527096161]
+texture_filter = 1
+custom_minimum_size = Vector2(175, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+theme = ExtResource("2_h273h")
+text = "Exit"
+alignment = 2
