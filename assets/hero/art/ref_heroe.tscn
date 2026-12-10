@@ -7,6 +7,275 @@
 diffuse_texture = ExtResource("1_s5g0j")
 normal_texture = ExtResource("2_1xdj4")
 
+[sub_resource type="Animation" id="Animation_1xdj4"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HeroeV01:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [3]
+}
+
+[sub_resource type="Animation" id="Animation_n1s5w"]
+resource_name = "action_attack"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HeroeV01:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(-0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_ddchw"]
+resource_name = "action_buff"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HeroeV01:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(-0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [2]
+}
+
+[sub_resource type="Animation" id="Animation_tox6n"]
+resource_name = "action_defense"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HeroeV01:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [3]
+}
+
+[sub_resource type="Animation" id="Animation_xfk1r"]
+resource_name = "get_damage"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HeroeV01:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(-0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_o8a33"]
+resource_name = "idle_attack"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HeroeV01:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(-0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_7v847"]
+resource_name = "idle_buff"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HeroeV01:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(-0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [2]
+}
+
+[sub_resource type="Animation" id="Animation_nyha1"]
+resource_name = "idle_defense"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HeroeV01:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [3]
+}
+
+[sub_resource type="Animation" id="Animation_jdmk0"]
+resource_name = "idle_still"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HeroeV01:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(-0.033333335),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_n1s5w"]
+_data = {
+&"RESET": SubResource("Animation_1xdj4"),
+&"action_attack": SubResource("Animation_n1s5w"),
+&"action_buff": SubResource("Animation_ddchw"),
+&"action_defense": SubResource("Animation_tox6n"),
+&"get_damage": SubResource("Animation_xfk1r"),
+&"idle_attack": SubResource("Animation_o8a33"),
+&"idle_buff": SubResource("Animation_7v847"),
+&"idle_defense": SubResource("Animation_nyha1"),
+&"idle_still": SubResource("Animation_jdmk0")
+}
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_1xdj4"]
+animation = &"action_attack"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_xfk1r"]
+animation = &"action_buff"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_o8a33"]
+animation = &"action_defense"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_5uq43"]
+animation = &"get_damage"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_0pw2p"]
+animation = &"idle_attack"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_18hx5"]
+animation = &"idle_buff"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_rbpa5"]
+animation = &"idle_defense"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_4lgh3"]
+animation = &"idle_still"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_e0eiq"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_hyc6c"]
+advance_mode = 2
+advance_condition = &"damaged"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_8ptxt"]
+advance_mode = 2
+advance_condition = &"damaged"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_r0mey"]
+advance_mode = 2
+advance_condition = &"damaged"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_gfi8a"]
+advance_mode = 2
+advance_condition = &"damaged"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7v847"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_nyha1"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_jdmk0"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_n1s5w"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ddchw"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_tox6n"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_5uq43"]
+advance_mode = 2
+advance_condition = &"damaged"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_0pw2p"]
+advance_mode = 2
+advance_condition = &"damaged"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_18hx5"]
+advance_mode = 2
+advance_condition = &"damaged"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_rbpa5"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_1xdj4"]
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_xfk1r"]
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_o8a33"]
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_1008p"]
+states/Start/position = Vector2(-72.8, 94.687996)
+states/action_attack/node = SubResource("AnimationNodeAnimation_1xdj4")
+states/action_attack/position = Vector2(416.40002, 1.7200036)
+states/action_buff/node = SubResource("AnimationNodeAnimation_xfk1r")
+states/action_buff/position = Vector2(688.4, 92.600006)
+states/action_defense/node = SubResource("AnimationNodeAnimation_o8a33")
+states/action_defense/position = Vector2(1007.7999, 211.84001)
+states/get_damage/node = SubResource("AnimationNodeAnimation_5uq43")
+states/get_damage/position = Vector2(522.2001, 365.56)
+states/idle_attack/node = SubResource("AnimationNodeAnimation_0pw2p")
+states/idle_attack/position = Vector2(222.63998, -17.599997)
+states/idle_buff/node = SubResource("AnimationNodeAnimation_18hx5")
+states/idle_buff/position = Vector2(512.4, 73.8944)
+states/idle_defense/node = SubResource("AnimationNodeAnimation_rbpa5")
+states/idle_defense/position = Vector2(771.6, 211.20001)
+states/idle_still/node = SubResource("AnimationNodeAnimation_4lgh3")
+states/idle_still/position = Vector2(86.79999, 93.728)
+transitions = ["Start", "idle_still", SubResource("AnimationNodeStateMachineTransition_e0eiq"), "idle_still", "get_damage", SubResource("AnimationNodeStateMachineTransition_hyc6c"), "idle_defense", "get_damage", SubResource("AnimationNodeStateMachineTransition_8ptxt"), "idle_buff", "get_damage", SubResource("AnimationNodeStateMachineTransition_r0mey"), "idle_attack", "get_damage", SubResource("AnimationNodeStateMachineTransition_gfi8a"), "idle_still", "idle_attack", SubResource("AnimationNodeStateMachineTransition_7v847"), "idle_still", "idle_buff", SubResource("AnimationNodeStateMachineTransition_nyha1"), "idle_still", "idle_defense", SubResource("AnimationNodeStateMachineTransition_jdmk0"), "idle_attack", "action_attack", SubResource("AnimationNodeStateMachineTransition_n1s5w"), "idle_buff", "action_buff", SubResource("AnimationNodeStateMachineTransition_ddchw"), "idle_defense", "action_defense", SubResource("AnimationNodeStateMachineTransition_tox6n"), "action_defense", "get_damage", SubResource("AnimationNodeStateMachineTransition_5uq43"), "action_buff", "get_damage", SubResource("AnimationNodeStateMachineTransition_0pw2p"), "action_attack", "get_damage", SubResource("AnimationNodeStateMachineTransition_18hx5"), "get_damage", "idle_still", SubResource("AnimationNodeStateMachineTransition_rbpa5"), "action_attack", "idle_still", SubResource("AnimationNodeStateMachineTransition_1xdj4"), "action_buff", "idle_still", SubResource("AnimationNodeStateMachineTransition_xfk1r"), "action_defense", "idle_still", SubResource("AnimationNodeStateMachineTransition_o8a33")]
+graph_offset = Vector2(-150, -56)
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_1xdj4"]
+graph_offset = Vector2(-180.8, 102.4)
+nodes/output/position = Vector2(496, 176)
+nodes/StateMachine/node = SubResource("AnimationNodeStateMachine_1008p")
+nodes/StateMachine/position = Vector2(225.6, 198)
+node_connections = [&"output", 0, &"StateMachine"]
+
 [node name="RefHeroe" type="Node2D" unique_id=63091300]
 
 [node name="HeroeV01" type="Sprite2D" parent="." unique_id=704360936]
@@ -15,3 +284,11 @@ texture = SubResource("CanvasTexture_2mj85")
 hframes = 2
 vframes = 2
 frame = 3
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1489845479]
+libraries/ = SubResource("AnimationLibrary_n1s5w")
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=417631840]
+tree_root = SubResource("AnimationNodeBlendTree_1xdj4")
+anim_player = NodePath("../AnimationPlayer")
+parameters/StateMachine/conditions/damaged = false

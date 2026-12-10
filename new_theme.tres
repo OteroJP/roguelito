@@ -3,6 +3,7 @@
 [ext_resource type="FontFile" uid="uid://cltslnu2bmca3" path="res://scenes/assets/Aurusenthial Gothic Soft.ttf" id="1_amlv4"]
 [ext_resource type="Texture2D" uid="uid://dqkctd035hj4t" path="res://assets/villain/spell_see.tres" id="2_i7eh4"]
 [ext_resource type="Texture2D" uid="uid://dpkgp68s6ifb8" path="res://assets/villain/spell_see_active.tres" id="3_78ylj"]
+[ext_resource type="Texture2D" uid="uid://c88t6gpi0n1sy" path="res://assets/villain/art/villain_scepter_partes.png" id="4_aggjg"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i7eh4"]
 texture = ExtResource("2_i7eh4")
@@ -21,6 +22,20 @@ axis_stretch_horizontal = 1
 axis_stretch_vertical = 1
 region_rect = Rect2(0, 0, 50, 40)
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i4s4l"]
+texture = ExtResource("4_aggjg")
+texture_margin_top = 12.0
+texture_margin_right = 1.0
+texture_margin_bottom = 12.0
+axis_stretch_vertical = 1
+region_rect = Rect2(5, 4, 37, 48.42)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i66g5"]
+texture = ExtResource("4_aggjg")
+texture_margin_top = 12.0
+texture_margin_bottom = 12.0
+region_rect = Rect2(5, 52.195, 37, 48)
+
 [resource]
 Button/colors/font_color = Color(0.7372549, 0.8666667, 0.8901961, 1)
 Button/colors/font_focus_color = Color(0.37254903, 0.8039216, 0.89411765, 1)
@@ -30,3 +45,5 @@ Button/styles/focus = SubResource("StyleBoxTexture_i7eh4")
 Button/styles/hover = SubResource("StyleBoxTexture_i7eh4")
 Button/styles/normal = SubResource("StyleBoxEmpty_i7eh4")
 Button/styles/pressed = SubResource("StyleBoxTexture_aggjg")
+ProgressBar/styles/background = SubResource("StyleBoxTexture_i4s4l")
+ProgressBar/styles/fill = SubResource("StyleBoxTexture_i66g5")
