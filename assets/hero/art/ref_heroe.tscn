@@ -31,15 +31,14 @@ tracks/0/path = NodePath("HeroeV01:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(-0.033333335),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [1]
+"times": PackedFloat32Array(-0.033333335, 0.8666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [3, 5]
 }
 
 [sub_resource type="Animation" id="Animation_ddchw"]
 resource_name = "action_buff"
-loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -47,10 +46,10 @@ tracks/0/path = NodePath("HeroeV01:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(-0.033333335),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [2]
+"times": PackedFloat32Array(0.1, 0.6333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [7, 9]
 }
 
 [sub_resource type="Animation" id="Animation_tox6n"]
@@ -62,14 +61,15 @@ tracks/0/path = NodePath("HeroeV01:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [3]
+"times": PackedFloat32Array(0, 0.8666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [10, 14]
 }
 
 [sub_resource type="Animation" id="Animation_xfk1r"]
 resource_name = "get_damage"
+length = 0.7
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -77,14 +77,47 @@ tracks/0/path = NodePath("HeroeV01:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(-0.033333335),
+"times": PackedFloat32Array(0.06666667, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [15, 16]
+}
+
+[sub_resource type="Animation" id="Animation_0pw2p"]
+resource_name = "get_damage_recover"
+length = 0.19999999999999998
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HeroeV01:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [0]
+"update": 0,
+"values": [17]
+}
+
+[sub_resource type="Animation" id="Animation_5uq43"]
+resource_name = "get_dead"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("HeroeV01:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.13333334, 1.6333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [18, 23]
 }
 
 [sub_resource type="Animation" id="Animation_o8a33"]
 resource_name = "idle_attack"
+length = 0.8
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -93,10 +126,10 @@ tracks/0/path = NodePath("HeroeV01:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(-0.033333335),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [1]
+"times": PackedFloat32Array(-0.033333335, 0.53333336),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [2, 3]
 }
 
 [sub_resource type="Animation" id="Animation_7v847"]
@@ -109,10 +142,10 @@ tracks/0/path = NodePath("HeroeV01:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(-0.033333335),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [2]
+"times": PackedFloat32Array(-0.033333335, 0.76666665),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [6, 7]
 }
 
 [sub_resource type="Animation" id="Animation_nyha1"]
@@ -125,10 +158,10 @@ tracks/0/path = NodePath("HeroeV01:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [3]
+"times": PackedFloat32Array(0, 0.73333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [10, 11]
 }
 
 [sub_resource type="Animation" id="Animation_jdmk0"]
@@ -141,10 +174,10 @@ tracks/0/path = NodePath("HeroeV01:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(-0.033333335),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [0]
+"times": PackedFloat32Array(-0.033333335, 0.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0, 1]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_n1s5w"]
@@ -154,6 +187,8 @@ _data = {
 &"action_buff": SubResource("Animation_ddchw"),
 &"action_defense": SubResource("Animation_tox6n"),
 &"get_damage": SubResource("Animation_xfk1r"),
+&"get_damage_recover": SubResource("Animation_0pw2p"),
+&"get_dead": SubResource("Animation_5uq43"),
 &"idle_attack": SubResource("Animation_o8a33"),
 &"idle_buff": SubResource("Animation_7v847"),
 &"idle_defense": SubResource("Animation_nyha1"),
@@ -171,6 +206,12 @@ animation = &"action_defense"
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_5uq43"]
 animation = &"get_damage"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_f8l5f"]
+animation = &"get_damage_recover"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_7v847"]
+animation = &"get_dead"
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_0pw2p"]
 animation = &"idle_attack"
@@ -214,12 +255,15 @@ advance_mode = 2
 
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_n1s5w"]
 advance_mode = 2
+advance_condition = &"success"
 
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ddchw"]
 advance_mode = 2
+advance_condition = &"success"
 
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_tox6n"]
 advance_mode = 2
+advance_condition = &"success"
 
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_5uq43"]
 advance_mode = 2
@@ -248,8 +292,21 @@ advance_mode = 2
 switch_mode = 2
 advance_mode = 2
 
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_4lgh3"]
+switch_mode = 2
+advance_mode = 2
+advance_condition = &"dead"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ip33m"]
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_f8l5f"]
+switch_mode = 2
+advance_mode = 2
+
 [sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_1008p"]
-states/Start/position = Vector2(-72.8, 94.687996)
+states/Start/position = Vector2(-76.8, 297.08798)
 states/action_attack/node = SubResource("AnimationNodeAnimation_1xdj4")
 states/action_attack/position = Vector2(416.40002, 1.7200036)
 states/action_buff/node = SubResource("AnimationNodeAnimation_xfk1r")
@@ -257,20 +314,24 @@ states/action_buff/position = Vector2(688.4, 92.600006)
 states/action_defense/node = SubResource("AnimationNodeAnimation_o8a33")
 states/action_defense/position = Vector2(1007.7999, 211.84001)
 states/get_damage/node = SubResource("AnimationNodeAnimation_5uq43")
-states/get_damage/position = Vector2(522.2001, 365.56)
+states/get_damage/position = Vector2(450.20007, 376.76)
+states/get_damage_recover/node = SubResource("AnimationNodeAnimation_f8l5f")
+states/get_damage_recover/position = Vector2(449.92007, 504)
+states/get_dead/node = SubResource("AnimationNodeAnimation_7v847")
+states/get_dead/position = Vector2(640.2, 438.2)
 states/idle_attack/node = SubResource("AnimationNodeAnimation_0pw2p")
 states/idle_attack/position = Vector2(222.63998, -17.599997)
 states/idle_buff/node = SubResource("AnimationNodeAnimation_18hx5")
 states/idle_buff/position = Vector2(512.4, 73.8944)
 states/idle_defense/node = SubResource("AnimationNodeAnimation_rbpa5")
-states/idle_defense/position = Vector2(771.6, 211.20001)
+states/idle_defense/position = Vector2(771.6, 211.55202)
 states/idle_still/node = SubResource("AnimationNodeAnimation_4lgh3")
-states/idle_still/position = Vector2(86.79999, 93.728)
-transitions = ["Start", "idle_still", SubResource("AnimationNodeStateMachineTransition_e0eiq"), "idle_still", "get_damage", SubResource("AnimationNodeStateMachineTransition_hyc6c"), "idle_defense", "get_damage", SubResource("AnimationNodeStateMachineTransition_8ptxt"), "idle_buff", "get_damage", SubResource("AnimationNodeStateMachineTransition_r0mey"), "idle_attack", "get_damage", SubResource("AnimationNodeStateMachineTransition_gfi8a"), "idle_still", "idle_attack", SubResource("AnimationNodeStateMachineTransition_7v847"), "idle_still", "idle_buff", SubResource("AnimationNodeStateMachineTransition_nyha1"), "idle_still", "idle_defense", SubResource("AnimationNodeStateMachineTransition_jdmk0"), "idle_attack", "action_attack", SubResource("AnimationNodeStateMachineTransition_n1s5w"), "idle_buff", "action_buff", SubResource("AnimationNodeStateMachineTransition_ddchw"), "idle_defense", "action_defense", SubResource("AnimationNodeStateMachineTransition_tox6n"), "action_defense", "get_damage", SubResource("AnimationNodeStateMachineTransition_5uq43"), "action_buff", "get_damage", SubResource("AnimationNodeStateMachineTransition_0pw2p"), "action_attack", "get_damage", SubResource("AnimationNodeStateMachineTransition_18hx5"), "get_damage", "idle_still", SubResource("AnimationNodeStateMachineTransition_rbpa5"), "action_attack", "idle_still", SubResource("AnimationNodeStateMachineTransition_1xdj4"), "action_buff", "idle_still", SubResource("AnimationNodeStateMachineTransition_xfk1r"), "action_defense", "idle_still", SubResource("AnimationNodeStateMachineTransition_o8a33")]
-graph_offset = Vector2(-150, -56)
+states/idle_still/position = Vector2(82.79999, 296.128)
+transitions = ["Start", "idle_still", SubResource("AnimationNodeStateMachineTransition_e0eiq"), "idle_still", "get_damage", SubResource("AnimationNodeStateMachineTransition_hyc6c"), "idle_defense", "get_damage", SubResource("AnimationNodeStateMachineTransition_8ptxt"), "idle_buff", "get_damage", SubResource("AnimationNodeStateMachineTransition_r0mey"), "idle_attack", "get_damage", SubResource("AnimationNodeStateMachineTransition_gfi8a"), "idle_still", "idle_attack", SubResource("AnimationNodeStateMachineTransition_7v847"), "idle_still", "idle_buff", SubResource("AnimationNodeStateMachineTransition_nyha1"), "idle_still", "idle_defense", SubResource("AnimationNodeStateMachineTransition_jdmk0"), "idle_attack", "action_attack", SubResource("AnimationNodeStateMachineTransition_n1s5w"), "idle_buff", "action_buff", SubResource("AnimationNodeStateMachineTransition_ddchw"), "idle_defense", "action_defense", SubResource("AnimationNodeStateMachineTransition_tox6n"), "action_defense", "get_damage", SubResource("AnimationNodeStateMachineTransition_5uq43"), "action_buff", "get_damage", SubResource("AnimationNodeStateMachineTransition_0pw2p"), "action_attack", "get_damage", SubResource("AnimationNodeStateMachineTransition_18hx5"), "get_damage", "idle_still", SubResource("AnimationNodeStateMachineTransition_rbpa5"), "action_attack", "idle_still", SubResource("AnimationNodeStateMachineTransition_1xdj4"), "action_buff", "idle_still", SubResource("AnimationNodeStateMachineTransition_xfk1r"), "action_defense", "idle_still", SubResource("AnimationNodeStateMachineTransition_o8a33"), "get_damage", "get_dead", SubResource("AnimationNodeStateMachineTransition_4lgh3"), "get_damage", "get_damage_recover", SubResource("AnimationNodeStateMachineTransition_ip33m"), "get_damage_recover", "idle_still", SubResource("AnimationNodeStateMachineTransition_f8l5f")]
+graph_offset = Vector2(1, 53)
 
 [sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_1xdj4"]
-graph_offset = Vector2(-180.8, 102.4)
+graph_offset = Vector2(-85.58744, 76.82698)
 nodes/output/position = Vector2(496, 176)
 nodes/StateMachine/node = SubResource("AnimationNodeStateMachine_1008p")
 nodes/StateMachine/position = Vector2(225.6, 198)
@@ -281,8 +342,8 @@ node_connections = [&"output", 0, &"StateMachine"]
 [node name="HeroeV01" type="Sprite2D" parent="." unique_id=704360936]
 texture_filter = 1
 texture = SubResource("CanvasTexture_2mj85")
-hframes = 2
-vframes = 2
+hframes = 5
+vframes = 5
 frame = 3
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1489845479]
@@ -292,3 +353,5 @@ libraries/ = SubResource("AnimationLibrary_n1s5w")
 tree_root = SubResource("AnimationNodeBlendTree_1xdj4")
 anim_player = NodePath("../AnimationPlayer")
 parameters/StateMachine/conditions/damaged = false
+parameters/StateMachine/conditions/dead = false
+parameters/StateMachine/conditions/success = false
