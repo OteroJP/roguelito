@@ -36,8 +36,8 @@ RefLair (Node2D)
 │   └── EstadosV01       (Sprite2D, 6 frames — belongs to player counters)
 │
 └── [Hero view]
-    ├── RefHeroe        (hero visual)
-    └── RefHealthbar    (hero health bar)
+	├── RefHeroe        (hero visual)
+	└── RefHealthbar    (hero health bar)
 ```
 
 ---
@@ -65,28 +65,28 @@ Control  [script: combat_room.gd]
 │       └── Camera2D
 │
 └── HBoxContainer                 (actually a VBoxContainer)
-    ├── PlayingArea               = scenes/playing_area.tscn
-    │   └── PlayingColumn
-    │       ├── CardSlotOne (+ Content, CancelledOverlay)
-    │       └── CardSlotTwo (+ Content, CancelledOverlay)
-    └── InteractiveContainer      (MarginContainer)
-        └── VillainVisuals        [runtime, scenes/villain_visuals.tscn]
-            ├── StatsAndAbilities
-            │   ├── DeckContainer/Deck
-            │   ├── StatusContainer/Statuses
-            │   ├── HealthContainer (Health, HealthLabel)
-            │   ├── ManaContainer (ManaDelta, Mana, ManaLabel)
-            │   └── DiscardContainer/Discard
-            ├── Separator/MarginContainer/VBoxContainer/Spellbook
-            ├── HandContainer
-            │   ├── Hand          (card hand)
-            │   ├── Buttons       (ConfirmButton, CancelButton)
-            │   └── SpellConfirmBtn
-            ├── VBoxContainer
-            │   ├── Symbols       (CurrentSymbol, SymbolCompleted)
-            │   ├── Label         ("CURRENT SYMBOL")
-            │   └── SymbolCounters
-            └── Control           (hidden viewport helper)
+	├── PlayingArea               = scenes/playing_area.tscn
+	│   └── PlayingColumn
+	│       ├── CardSlotOne (+ Content, CancelledOverlay)
+	│       └── CardSlotTwo (+ Content, CancelledOverlay)
+	└── InteractiveContainer      (MarginContainer)
+		└── VillainVisuals        [runtime, scenes/villain_visuals.tscn]
+			├── StatsAndAbilities
+			│   ├── DeckContainer/Deck
+			│   ├── StatusContainer/Statuses
+			│   ├── HealthContainer (Health, HealthLabel)
+			│   ├── ManaContainer (ManaDelta, Mana, ManaLabel)
+			│   └── DiscardContainer/Discard
+			├── Separator/MarginContainer/VBoxContainer/Spellbook
+			├── HandContainer
+			│   ├── Hand          (card hand)
+			│   ├── Buttons       (ConfirmButton, CancelButton)
+			│   └── SpellConfirmBtn
+			├── VBoxContainer
+			│   ├── Symbols       (CurrentSymbol, SymbolCompleted)
+			│   ├── Label         ("CURRENT SYMBOL")
+			│   └── SymbolCounters
+			└── Control           (hidden viewport helper)
 ```
 
 ---

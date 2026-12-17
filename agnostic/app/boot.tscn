@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://geirjajx3u6w"]
+
+[ext_resource type="Script" uid="uid://csa7crllyvjyf" path="res://agnostic/app/boot.gd" id="1_x0o4e"]
+[ext_resource type="Shader" uid="uid://cfkdsxs02slaq" path="res://pulga.gdshader" id="2_xlsw5"]
+[ext_resource type="Texture2D" uid="uid://vugydh3m3koa" path="res://logopulga.svg" id="3_ovng7"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_tw8ef"]
+shader = ExtResource("2_xlsw5")
+shader_parameter/flash_amount = 1.0
+
+[node name="Boot" type="ColorRect" unique_id=1498053452]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+color = Color(0.013224469, 0.0132244695, 0.013224469, 1)
+script = ExtResource("1_x0o4e")
+
+[node name="Control" type="Control" parent="." unique_id=1199622878]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 6)
+
+[node name="ProgressBar" type="ProgressBar" parent="Control" unique_id=1082886248]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -2.0
+offset_top = -13.5
+offset_right = 2.0
+offset_bottom = 13.5
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 20)
+value = 45.0
+
+[node name="TextureRect" type="TextureRect" parent="Control" unique_id=1031253154]
+material = SubResource("ShaderMaterial_tw8ef")
+custom_minimum_size = Vector2(100, 0)
+custom_maximum_size = Vector2(160, -1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -60.0
+offset_top = -60.0
+offset_right = 60.0
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, -60)
+texture = ExtResource("3_ovng7")
+expand_mode = 4

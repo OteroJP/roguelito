@@ -1,0 +1,342 @@
+[gd_scene format=3 uid="uid://draboxyq5mqy"]
+
+[ext_resource type="Script" uid="uid://csxg4i2daxatp" path="res://dungeon/character/villain/right_hand.gd" id="1_btfva"]
+[ext_resource type="Texture2D" uid="uid://c7gnandyr0nuh" path="res://assets/villain/art/villain_handR.png" id="1_hv3ue"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_i4s4l"]
+diffuse_texture = ExtResource("1_hv3ue")
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_046i7"]
+animation = &"idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_vc7df"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_wfq4g"]
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_35pt4"]
+states/idle/node = SubResource("AnimationNodeAnimation_046i7")
+states/idle/position = Vector2(422.8, 104.8)
+transitions = ["Start", "idle", SubResource("AnimationNodeStateMachineTransition_vc7df"), "idle", "End", SubResource("AnimationNodeStateMachineTransition_wfq4g")]
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_046i7"]
+nodes/StateMachine/node = SubResource("AnimationNodeStateMachine_35pt4")
+nodes/StateMachine/position = Vector2(-80, 112)
+node_connections = [&"output", 0, &"StateMachine"]
+
+[sub_resource type="Animation" id="Animation_046i7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("VillainArm/Fingers/Rings/ManaCounters:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [48]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("VillainArm/Fingers/Rings:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [44]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VillainArm/Fingers:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [40]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("VillainArm/Thumb:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [38]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("VillainArm/HandPalm:frame")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [34]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("VillainArm/Forearm:frame")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Orb/Sprite_orbegoo2:frame")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [16]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Orb/Sprite_orbegoo1:frame")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [11]
+}
+
+[sub_resource type="Animation" id="Animation_vc7df"]
+resource_name = "idle"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("VillainArm/Fingers/Rings/ManaCounters:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.56666666, 0.8333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [48, 49, 50, 49]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("VillainArm/Fingers/Rings:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = false
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.56666666, 0.8333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [44, 45, 46, 45]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VillainArm/Fingers:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = false
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.26666668, 0.56666666, 0.8333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [40, 41, 42, 41]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("VillainArm/Thumb:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = false
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.26666668, 0.53333336, 0.76666665),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [36, 37, 38, 37]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("VillainArm/HandPalm:frame")
+tracks/4/interp = 1
+tracks/4/loop_wrap = false
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.26666668, 0.53333336, 0.76666665),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [32, 33, 34, 33]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("VillainArm/Forearm:frame")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0, 1]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Orb/Sprite_orbegoo1:frame")
+tracks/6/interp = 1
+tracks/6/loop_wrap = false
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.93333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [11, 8]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Orb/Sprite_orbegoo2:frame")
+tracks/7/interp = 1
+tracks/7/loop_wrap = false
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [19, 16]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wfq4g"]
+_data = {
+&"RESET": SubResource("Animation_046i7"),
+&"idle": SubResource("Animation_vc7df")
+}
+
+[node name="RightHand" type="Node2D" unique_id=2094653323]
+script = ExtResource("1_btfva")
+
+[node name="Orb" type="Node2D" parent="." unique_id=799585378]
+
+[node name="Sprite_orbebase" type="Sprite2D" parent="Orb" unique_id=1456581893]
+texture_filter = 1
+texture = SubResource("CanvasTexture_i4s4l")
+hframes = 4
+vframes = 13
+frame = 4
+
+[node name="Sprite_orbegoo1" type="Sprite2D" parent="Orb" unique_id=1514502170]
+texture_filter = 1
+texture = SubResource("CanvasTexture_i4s4l")
+hframes = 4
+vframes = 13
+frame = 11
+
+[node name="Sprite_orbegoo2" type="Sprite2D" parent="Orb" unique_id=1304868722]
+texture_filter = 1
+texture = SubResource("CanvasTexture_i4s4l")
+hframes = 4
+vframes = 13
+frame = 16
+
+[node name="Sprite_orbevidrio" type="Sprite2D" parent="Orb" unique_id=403158414]
+texture_filter = 1
+texture = SubResource("CanvasTexture_i4s4l")
+hframes = 4
+vframes = 13
+frame = 20
+
+[node name="Sprite_orbecontorno" type="Sprite2D" parent="Orb" unique_id=32118088]
+texture_filter = 1
+texture = SubResource("CanvasTexture_i4s4l")
+hframes = 4
+vframes = 13
+frame = 24
+
+[node name="Spells" type="Node2D" parent="Orb" unique_id=447555066]
+
+[node name="SpellSprites" type="Sprite2D" parent="Orb/Spells" unique_id=1508169967]
+unique_name_in_owner = true
+texture_filter = 1
+texture = SubResource("CanvasTexture_i4s4l")
+hframes = 4
+vframes = 13
+frame = 28
+
+[node name="VillainArm" type="Node2D" parent="." unique_id=1672418245]
+
+[node name="Forearm" type="Sprite2D" parent="VillainArm" unique_id=631809612]
+texture_filter = 1
+texture = SubResource("CanvasTexture_i4s4l")
+hframes = 4
+vframes = 13
+
+[node name="HandPalm" type="Sprite2D" parent="VillainArm" unique_id=651986496]
+texture_filter = 1
+texture = SubResource("CanvasTexture_i4s4l")
+hframes = 4
+vframes = 13
+frame = 34
+
+[node name="HandPalmDemo" type="Sprite2D" parent="VillainArm" unique_id=338240940]
+z_index = -1
+texture_filter = 1
+position = Vector2(-40, 0)
+texture = SubResource("CanvasTexture_i4s4l")
+hframes = 4
+vframes = 13
+frame = 38
+
+[node name="Thumb" type="Sprite2D" parent="VillainArm" unique_id=1237466711]
+texture_filter = 1
+texture = SubResource("CanvasTexture_i4s4l")
+hframes = 4
+vframes = 13
+frame = 38
+
+[node name="Fingers" type="Sprite2D" parent="VillainArm" unique_id=1636850341]
+texture_filter = 1
+texture = SubResource("CanvasTexture_i4s4l")
+hframes = 4
+vframes = 13
+frame = 40
+
+[node name="Rings" type="Sprite2D" parent="VillainArm/Fingers" unique_id=1820676051]
+texture_filter = 1
+texture = SubResource("CanvasTexture_i4s4l")
+hframes = 4
+vframes = 13
+frame = 44
+
+[node name="ManaCounters" type="Sprite2D" parent="VillainArm/Fingers/Rings" unique_id=738305777]
+texture_filter = 1
+texture = SubResource("CanvasTexture_i4s4l")
+hframes = 4
+vframes = 13
+frame = 48
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=1912722900]
+tree_root = SubResource("AnimationNodeBlendTree_046i7")
+anim_player = NodePath("../AnimationPlayer")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1330995004]
+libraries/ = SubResource("AnimationLibrary_wfq4g")
+autoplay = &"idle"

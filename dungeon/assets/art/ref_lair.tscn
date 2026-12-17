@@ -111,26 +111,32 @@ texture_scale = 0.56
 height = 5.0
 
 [node name="RefPlayerCard" parent="." unique_id=1022397110 instance=ExtResource("4_4dvji")]
+visible = false
 offset_left = -2.0
 offset_top = 172.0
 offset_right = -2.0
 offset_bottom = 172.0
 
 [node name="RefVillainHandR" parent="." unique_id=1087944000 instance=ExtResource("7_8okc0")]
+visible = false
 position = Vector2(219, 97)
 
 [node name="RefVillainHandL" parent="." unique_id=1500564363 instance=ExtResource("7_wg312")]
+visible = false
 position = Vector2(-259, 37)
 
-[node name="RefHeroe" parent="." unique_id=63091300 instance=ExtResource("8_wg312")]
-position = Vector2(61, -25)
-
 [node name="EstadosV01" type="Sprite2D" parent="." unique_id=1816705626]
+visible = false
 texture_filter = 1
 position = Vector2(-214, -38)
 texture = ExtResource("9_2mj85")
 vframes = 6
 
+[node name="RefHeroe" parent="." unique_id=63091300 instance=ExtResource("8_wg312")]
+visible = false
+position = Vector2(61, -25)
+
 [node name="RefHealthbar" parent="." unique_id=1651142802 instance=ExtResource("10_mse41")]
+visible = false
 offset_top = -115.0
 offset_bottom = -115.0

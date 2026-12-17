@@ -11,16 +11,19 @@ config_version=5
 [application]
 
 config/name="Roguelito"
-run/main_scene="uid://c6a2ffow874yf"
+run/main_scene="uid://geirjajx3u6w"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [autoload]
 
+App="*res://agnostic/app/app.gd"
 GameManager="*uid://pq6w8aw27i4k"
 
 [display]
 
+window/size/viewport_width=640
+window/size/viewport_height=360
 window/size/mode=2
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"

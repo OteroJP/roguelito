@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cbh4ftlr17kb4"]
+
+[ext_resource type="PackedScene" uid="uid://draboxyq5mqy" path="res://dungeon/character/villain/right_hand.tscn" id="1_laxdj"]
+[ext_resource type="PackedScene" uid="uid://i6ysn6pa7rs2" path="res://dungeon/character/villain/left_hand.tscn" id="2_fuhvx"]
+
+[node name="Villain" type="Node2D" unique_id=348339096]
+z_index = 1
+
+[node name="RightHand" parent="." unique_id=2094653323 instance=ExtResource("1_laxdj")]
+position = Vector2(221, -75)
+
+[node name="LeftHand" parent="." unique_id=306692443 instance=ExtResource("2_fuhvx")]
+position = Vector2(-257, -135)

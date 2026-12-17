@@ -1,0 +1,245 @@
+[gd_scene format=4 uid="uid://g7alaymqgqo0"]
+
+[ext_resource type="Theme" uid="uid://bygg8id15j4i0" path="res://new_theme.tres" id="1_dl5mb"]
+[ext_resource type="Texture2D" uid="uid://05idoddambwy" path="res://assets/villain/art/villain_scepter_parts.png" id="2_8mlma"]
+[ext_resource type="Texture2D" uid="uid://c05e6ge0c3dmx" path="res://assets/villain/art/villain_scepter_sections.png" id="3_y7gr5"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xmiun"]
+texture = ExtResource("2_8mlma")
+texture_region_size = Vector2i(37, 12)
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+0:9/0 = 0
+0:10/0 = 0
+0:11/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_i4s4l"]
+tile_size = Vector2i(37, 12)
+sources/0 = SubResource("TileSetAtlasSource_xmiun")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i4s4l"]
+atlas = ExtResource("2_8mlma")
+region = Rect2(0, 0, 37, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fo0v4"]
+atlas = ExtResource("2_8mlma")
+region = Rect2(0, 96, 36, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lfwqu"]
+atlas = ExtResource("2_8mlma")
+region = Rect2(0, 48, 37, 48)
+
+[node name="Scepter" type="Node2D" unique_id=503809519]
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1113421548]
+texture_filter = 1
+offset_top = 2.0
+offset_right = 36.999985
+offset_bottom = 122.0
+theme = ExtResource("1_dl5mb")
+value = 90.1
+fill_mode = 3
+show_percentage = false
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=445482832]
+texture_filter = 1
+position = Vector2(0, -10)
+tile_map_data = PackedByteArray("AAAAAAoAAAAAAAsAAAAAAAkAAAAAAAoAAAAAAAgAAAAAAAoAAAAAAAcAAAAAAAoAAAAAAAYAAAAAAAoAAAAAAAUAAAAAAAkAAAAAAAQAAAAAAAoAAAAAAAMAAAAAAAoAAAAAAAIAAAAAAAoAAAAAAAEAAAAAAAoAAAA=")
+tile_set = SubResource("TileSet_i4s4l")
+
+[node name="vidrioback" type="Sprite2D" parent="." unique_id=50189220]
+visible = false
+texture_filter = 1
+texture = ExtResource("3_y7gr5")
+vframes = 8
+
+[node name="vidrioback3" type="Sprite2D" parent="vidrioback" unique_id=1923947430]
+texture_filter = 1
+position = Vector2(0, 24)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+
+[node name="vidrioback4" type="Sprite2D" parent="vidrioback" unique_id=897886805]
+texture_filter = 1
+position = Vector2(0, 36)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+
+[node name="vidrioback" type="Sprite2D" parent="vidrioback" unique_id=2102691180]
+texture_filter = 1
+position = Vector2(0, 12)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+
+[node name="vidrioback5" type="Sprite2D" parent="vidrioback" unique_id=505587273]
+texture_filter = 1
+position = Vector2(0.5, 84)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+
+[node name="vidrioback6" type="Sprite2D" parent="vidrioback" unique_id=1728473292]
+texture_filter = 1
+position = Vector2(0.5, 96)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+
+[node name="vidrioback7" type="Sprite2D" parent="vidrioback" unique_id=860874151]
+texture_filter = 1
+position = Vector2(0.5, 72)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+
+[node name="vidrioback10" type="Sprite2D" parent="vidrioback" unique_id=9131979]
+texture_filter = 1
+position = Vector2(0, 60)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+
+[node name="vidrioback8" type="Sprite2D" parent="vidrioback" unique_id=1824469340]
+texture_filter = 1
+position = Vector2(0.5, 108)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+
+[node name="vidrioback9" type="Sprite2D" parent="vidrioback" unique_id=1961357363]
+texture_filter = 1
+position = Vector2(0.5, 120)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+frame = 4
+
+[node name="vidrioback2" type="Sprite2D" parent="vidrioback" unique_id=122140667]
+texture_filter = 1
+position = Vector2(0, 48)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+
+[node name="Node2D" type="Node2D" parent="." unique_id=880188092]
+visible = false
+
+[node name="bloodsection" type="Sprite2D" parent="Node2D" unique_id=1779986437]
+texture_filter = 1
+position = Vector2(0, 60)
+scale = Vector2(1, 9)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+frame = 1
+
+[node name="bloodtop2" type="Sprite2D" parent="Node2D" unique_id=719157534]
+texture_filter = 1
+position = Vector2(0.75, 120)
+scale = Vector2(0.9864865, 1)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+frame = 6
+
+[node name="bloodtop" type="Sprite2D" parent="Node2D" unique_id=2140309648]
+texture_filter = 1
+texture = ExtResource("3_y7gr5")
+vframes = 8
+frame = 2
+
+[node name="sector3" type="Sprite2D" parent="Node2D" unique_id=141226765]
+texture_filter = 1
+texture = ExtResource("3_y7gr5")
+vframes = 8
+frame = 3
+
+[node name="sector" type="Sprite2D" parent="Node2D/sector3" unique_id=966875093]
+texture_filter = 1
+position = Vector2(0, 12)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+frame = 3
+
+[node name="sector3" type="Sprite2D" parent="Node2D/sector3" unique_id=294951641]
+texture_filter = 1
+position = Vector2(0, 24)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+frame = 3
+
+[node name="sector6" type="Sprite2D" parent="Node2D/sector3" unique_id=1527097889]
+texture_filter = 1
+position = Vector2(0, 72)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+frame = 3
+
+[node name="sector10" type="Sprite2D" parent="Node2D/sector3" unique_id=1556260963]
+texture_filter = 1
+position = Vector2(0, 48)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+frame = 3
+
+[node name="sector4" type="Sprite2D" parent="Node2D/sector3" unique_id=370039073]
+texture_filter = 1
+position = Vector2(0, 60)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+frame = 7
+
+[node name="sector2" type="Sprite2D" parent="Node2D/sector3" unique_id=577162819]
+texture_filter = 1
+position = Vector2(0, 36)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+frame = 3
+
+[node name="sector7" type="Sprite2D" parent="Node2D/sector3" unique_id=1021106896]
+texture_filter = 1
+position = Vector2(0.5, 96)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+frame = 3
+
+[node name="sector8" type="Sprite2D" parent="Node2D/sector3" unique_id=1056551761]
+texture_filter = 1
+position = Vector2(0.5, 108)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+frame = 3
+
+[node name="sector9" type="Sprite2D" parent="Node2D/sector3" unique_id=1507268281]
+texture_filter = 1
+position = Vector2(0.5, 84)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+frame = 3
+
+[node name="sector5" type="Sprite2D" parent="Node2D/sector3" unique_id=733329695]
+texture_filter = 1
+position = Vector2(0.5, 120)
+texture = ExtResource("3_y7gr5")
+vframes = 8
+frame = 5
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=1115178547]
+visible = false
+texture_filter = 1
+texture_repeat = 2
+offset_left = 136.0
+offset_right = 176.0
+offset_bottom = 48.0
+value = 100.0
+fill_mode = 3
+texture_under = SubResource("AtlasTexture_i4s4l")
+texture_over = SubResource("AtlasTexture_fo0v4")
+texture_progress = SubResource("AtlasTexture_lfwqu")

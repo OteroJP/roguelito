@@ -1,9 +1,8 @@
 [gd_scene format=3 uid="uid://cs4gqthniprqk"]
 
-[ext_resource type="Script" uid="uid://k8dc6rewmx6n" path="res://dungeon/character/villain_visuals.gd" id="1_xt270"]
+[ext_resource type="Script" uid="uid://k8dc6rewmx6n" path="res://dungeon/character/villain/villain_view.gd" id="1_xt270"]
 [ext_resource type="StyleBox" uid="uid://b3umaj11b87yh" path="res://assets/villain_first_phase.tres" id="2_e5u3b"]
 [ext_resource type="Texture2D" uid="uid://c1teqyuhv6yl8" path="res://assets/villain/symbol_heart.png" id="2_mpbht"]
-[ext_resource type="Texture2D" uid="uid://cdoo4w6ycumq6" path="res://assets/villain/villain_hands.png" id="4_xt270"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_japx7"]
 
@@ -15,14 +14,6 @@ bg_color = Color(0.7882353, 0.54901963, 0.08235294, 0.6862745)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wr3jh"]
 bg_color = Color(0.7882353, 0.54901963, 0.08235294, 1)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_q2a87"]
-atlas = ExtResource("4_xt270")
-region = Rect2(340, 0, 180, 0)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_wm4fb"]
-atlas = ExtResource("4_xt270")
-region = Rect2(840, 0, 380, 0)
 
 [node name="VillainCards" type="HBoxContainer" unique_id=1026675182]
 offset_right = 913.0
@@ -269,14 +260,12 @@ size_flags_vertical = 3
 theme_override_constants/separation = 12
 
 [node name="Control" type="Control" parent="." unique_id=1839454495]
-visible = false
 layout_mode = 2
 
 [node name="TextureRect2" type="TextureRect" parent="Control" unique_id=1250678320]
 layout_mode = 0
 offset_right = 180.0
 offset_bottom = 768.0
-texture = SubResource("AtlasTexture_q2a87")
 
 [node name="Container" type="SubViewportContainer" parent="Control" unique_id=411690973]
 layout_mode = 0
@@ -293,7 +282,7 @@ stretch_shrink = 6
 [node name="SubViewport" type="SubViewport" parent="Control/Container" unique_id=1634475503]
 handle_input_locally = false
 size = Vector2i(914, 252)
-render_target_update_mode = 0
+render_target_update_mode = 4
 
 [node name="TextureRect" type="TextureRect" parent="Control" unique_id=1212117513]
 layout_mode = 0
@@ -301,4 +290,3 @@ offset_left = 1102.0
 offset_right = 1482.0
 offset_bottom = 768.0
 offset_transform_enabled = true
-texture = SubResource("AtlasTexture_wm4fb")

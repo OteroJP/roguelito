@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://i6ysn6pa7rs2"]
+
+[ext_resource type="Script" uid="uid://bcks0cikhfn4n" path="res://dungeon/character/villain/villain_left_hand.gd" id="1_xd1t2"]
+[ext_resource type="Texture2D" uid="uid://2d8kyfockeeu" path="res://assets/villain/art/villain_handL.png" id="2_vdyyc"]
+[ext_resource type="Texture2D" uid="uid://dg0ba225gtjo0" path="res://assets/villain/art/villain_handL_n.png" id="3_pkosm"]
+[ext_resource type="PackedScene" uid="uid://g7alaymqgqo0" path="res://dungeon/character/villain/scepter.tscn" id="4_j25u3"]
+[ext_resource type="PackedScene" uid="uid://db74p0yrl37w6" path="res://dungeon/character/villain/finial.tscn" id="5_3wv5i"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_rxst3"]
+diffuse_texture = ExtResource("2_vdyyc")
+normal_texture = ExtResource("3_pkosm")
+
+[node name="LeftHand" type="Node2D" unique_id=306692443]
+script = ExtResource("1_xd1t2")
+
+[node name="Staff" type="Sprite2D" parent="." unique_id=835052160]
+texture_filter = 1
+texture = SubResource("CanvasTexture_rxst3")
+hframes = 4
+vframes = 3
+frame = 3
+
+[node name="Scepter2" parent="." unique_id=503809519 instance=ExtResource("4_j25u3")]
+position = Vector2(-8, -77)
+
+[node name="Hand" type="Node2D" parent="." unique_id=486875391]
+
+[node name="Background" type="Node2D" parent="Hand" unique_id=1956533264]
+z_index = -1
+
+[node name="forearm" type="Sprite2D" parent="Hand/Background" unique_id=713042305]
+texture_filter = 1
+texture = SubResource("CanvasTexture_rxst3")
+hframes = 4
+vframes = 3
+
+[node name="palm" type="Sprite2D" parent="Hand/Background" unique_id=1817055922]
+texture_filter = 1
+texture = SubResource("CanvasTexture_rxst3")
+hframes = 4
+vframes = 3
+frame = 2
+
+[node name="Thumb" type="Sprite2D" parent="Hand" unique_id=1087335713]
+texture_filter = 1
+texture = SubResource("CanvasTexture_rxst3")
+hframes = 4
+vframes = 3
+frame = 5
+
+[node name="Fingers" type="Sprite2D" parent="Hand" unique_id=263581796]
+texture_filter = 1
+texture = SubResource("CanvasTexture_rxst3")
+hframes = 4
+vframes = 3
+frame = 6
+
+[node name="Finial" parent="." unique_id=452012058 instance=ExtResource("5_3wv5i")]
+unique_name_in_owner = true
+position = Vector2(0, -27)

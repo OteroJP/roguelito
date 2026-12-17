@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://db74p0yrl37w6"]
+
+[ext_resource type="Texture2D" uid="uid://2d8kyfockeeu" path="res://assets/villain/art/villain_handL.png" id="1_bs66t"]
+[ext_resource type="Texture2D" uid="uid://dg0ba225gtjo0" path="res://assets/villain/art/villain_handL_n.png" id="2_g13g5"]
+[ext_resource type="Texture2D" uid="uid://bwbjyuveupnr1" path="res://assets/villain/status_speed.tres" id="3_db2cd"]
+[ext_resource type="Script" uid="uid://dn7opn2sjse8d" path="res://dungeon/character/villain/staff_finial.gd" id="3_g13g5"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_i4s4l"]
+diffuse_texture = ExtResource("1_bs66t")
+normal_texture = ExtResource("2_g13g5")
+
+[sub_resource type="Curve2D" id="Curve2D_pyixt"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 77.33, 58, 0, 0, 77.33, -58, -32.03, -58, 0)
+}
+point_count = 2
+
+[node name="Finial" type="Sprite2D" unique_id=452012058]
+texture_filter = 1
+texture = SubResource("CanvasTexture_i4s4l")
+hframes = 4
+vframes = 3
+frame = 8
+script = ExtResource("3_g13g5")
+
+[node name="StatusCurvePath" type="Path2D" parent="." unique_id=1764019334]
+position = Vector2(8, -117)
+curve = SubResource("Curve2D_pyixt")
+
+[node name="First" type="PathFollow2D" parent="StatusCurvePath" unique_id=577039151]
+position = Vector2(58, 0)
+rotates = false
+cubic_interp = false
+loop = false
+
+[node name="Sprite2D" type="Sprite2D" parent="StatusCurvePath/First" unique_id=975528053]
+texture = ExtResource("3_db2cd")
+
+[node name="Second" type="PathFollow2D" parent="StatusCurvePath" unique_id=457016198]
+position = Vector2(42.471832, 41.003666)
+progress = 45.0
+rotates = false
+cubic_interp = false
+loop = false
+
+[node name="Sprite2D" type="Sprite2D" parent="StatusCurvePath/Second" unique_id=1110384082]
+texture = ExtResource("3_db2cd")
+
+[node name="Third" type="PathFollow2D" parent="StatusCurvePath" unique_id=1646250519]
+position = Vector2(-39.621872, 43.71173)
+progress = 135.0
+rotates = false
+cubic_interp = false
+loop = false
+
+[node name="Sprite2D" type="Sprite2D" parent="StatusCurvePath/Third" unique_id=44078983]
+texture = ExtResource("3_db2cd")
+
+[node name="Fourth" type="PathFollow2D" parent="StatusCurvePath" unique_id=218668466]
+position = Vector2(-57.88981, 3.9310062)
+progress = 180.0
+rotates = false
+cubic_interp = false
+loop = false
+
+[node name="Sprite2D" type="Sprite2D" parent="StatusCurvePath/Fourth" unique_id=1367971212]
+texture = ExtResource("3_db2cd")

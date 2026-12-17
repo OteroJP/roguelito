@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dsakfrfgkdj8u"]
 
-[ext_resource type="Script" uid="uid://dyl7ojhkdl43a" path="res://dungeon/character/hero_visuals.gd" id="1_lieq6"]
+[ext_resource type="Script" uid="uid://dyl7ojhkdl43a" path="res://dungeon/character/hero/hero_view.gd" id="1_lieq6"]
 [ext_resource type="Texture2D" uid="uid://4q335xxs2p" path="res://icon.svg" id="2_tknoa"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_nghp0"]

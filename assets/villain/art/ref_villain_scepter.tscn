@@ -54,7 +54,7 @@ offset_top = 2.0
 offset_right = 107.999985
 offset_bottom = 122.0
 theme = ExtResource("1_xmiun")
-value = 55.1
+value = 100.0
 fill_mode = 3
 show_percentage = false
 
@@ -147,6 +147,7 @@ vframes = 8
 frame = 6
 
 [node name="bloodtop" type="Sprite2D" parent="." unique_id=2140309648]
+visible = false
 texture_filter = 1
 texture = ExtResource("1_vn00p")
 vframes = 8

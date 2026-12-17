@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b8557o2sefgot"]
 
-[ext_resource type="Script" uid="uid://b23sa10vsyabe" path="res://dungeon/character/spell_button.gd" id="1_6qy5m"]
+[ext_resource type="Script" uid="uid://b23sa10vsyabe" path="res://dungeon/character/villain/spell_button.gd" id="1_6qy5m"]
 [ext_resource type="Texture2D" uid="uid://mx6ekdf7846i" path="res://assets/villain/spell_speed.tres" id="1_w2jb8"]
 [ext_resource type="Texture2D" uid="uid://pe8ik0detegj" path="res://assets/villain/spell_speed_active.tres" id="2_3ts4b"]
 

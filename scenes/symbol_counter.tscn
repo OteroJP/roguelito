@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://hj3gtb6iqefk"]
 
-[ext_resource type="Script" uid="uid://6kyhx31bbvb0" path="res://dungeon/character/symbol_counter.gd" id="1_nl15r"]
+[ext_resource type="Script" uid="uid://6kyhx31bbvb0" path="res://dungeon/character/villain/symbol_counter.gd" id="1_nl15r"]
 [ext_resource type="Texture2D" uid="uid://c1teqyuhv6yl8" path="res://assets/villain/symbol_heart.png" id="1_rigrg"]
 
 [node name="PanelContainer" type="PanelContainer" unique_id=290641268]
