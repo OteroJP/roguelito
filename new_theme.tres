@@ -4,6 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://dqkctd035hj4t" path="res://assets/villain/spell_see.tres" id="2_i7eh4"]
 [ext_resource type="Texture2D" uid="uid://dpkgp68s6ifb8" path="res://assets/villain/spell_see_active.tres" id="3_78ylj"]
 [ext_resource type="Texture2D" uid="uid://c88t6gpi0n1sy" path="res://assets/villain/art/villain_scepter_partes.png" id="4_aggjg"]
+[ext_resource type="FontFile" uid="uid://boeyaelfbn815" path="res://scenes/assets/gothic_pixel.ttf" id="4_nft0o"]
+[ext_resource type="Texture2D" uid="uid://crb7gl00w5pvm" path="res://scenes/assets/marcoHeroe.png" id="5_nft0o"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i7eh4"]
 texture = ExtResource("2_i7eh4")
@@ -23,6 +25,16 @@ axis_stretch_vertical = 1
 region_rect = Rect2(0, 0, 50, 40)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i4s4l"]
+texture = ExtResource("5_nft0o")
+texture_margin_left = 10.0
+texture_margin_top = 10.0
+texture_margin_right = 10.0
+texture_margin_bottom = 10.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+modulate_color = Color(1, 1, 1, 0.647)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0xefo"]
 texture = ExtResource("4_aggjg")
 texture_margin_top = 12.0
 texture_margin_right = 1.0
@@ -45,5 +57,8 @@ Button/styles/focus = SubResource("StyleBoxTexture_i7eh4")
 Button/styles/hover = SubResource("StyleBoxTexture_i7eh4")
 Button/styles/normal = SubResource("StyleBoxEmpty_i7eh4")
 Button/styles/pressed = SubResource("StyleBoxTexture_aggjg")
-ProgressBar/styles/background = SubResource("StyleBoxTexture_i4s4l")
+Label/font_sizes/font_size = 11
+Label/fonts/font = ExtResource("4_nft0o")
+PanelContainer/styles/panel = SubResource("StyleBoxTexture_i4s4l")
+ProgressBar/styles/background = SubResource("StyleBoxTexture_0xefo")
 ProgressBar/styles/fill = SubResource("StyleBoxTexture_i66g5")
