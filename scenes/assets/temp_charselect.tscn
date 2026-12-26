@@ -29,7 +29,7 @@ position = Vector2(320, 180)
 texture = ExtResource("1_tvxv1")
 hframes = 4
 vframes = 3
-frame = 4
+frame = 2
 
 [node name="sphere" type="Sprite2D" parent="." unique_id=2036812209]
 z_index = 3
@@ -47,7 +47,7 @@ position = Vector2(320, 180)
 texture = ExtResource("1_tvxv1")
 hframes = 4
 vframes = 3
-frame = 8
+frame = 6
 
 [node name="fg" type="Sprite2D" parent="." unique_id=744294880]
 z_index = 3
@@ -75,18 +75,18 @@ theme = ExtResource("2_s7obi")
 [node name="Name" type="Label" parent="PanelContainer/VBoxContainer" unique_id=856125105]
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
-text = "MAURICIO the many faced"
+text = "ILEIM, Lord of Evil"
 horizontal_alignment = 1
 
 [node name="datita" type="Label" parent="PanelContainer/VBoxContainer" unique_id=202911069]
 layout_mode = 2
-text = "Coward and fragile, needs minions and tricks to remain ahead of his rivals"
+text = "An expert in arcane magic, rituals, and poisons. The vile master of the Dark Castle."
 horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="datita2" type="Label" parent="PanelContainer/VBoxContainer" unique_id=1342701655]
 layout_mode = 2
-text = "minions    tricks   rotation"
+text = "Difficulty I"
 horizontal_alignment = 1
 autowrap_mode = 2
 
@@ -108,17 +108,17 @@ theme = ExtResource("2_s7obi")
 [node name="Name" type="Label" parent="PanelContainer2/VBoxContainer" unique_id=1606341213]
 layout_mode = 2
 theme_override_font_sizes/font_size = 16
-text = "ROMAGOS Left Handed Mathematician"
+text = "LITURGIA, the Knight from the One eyed Stag"
 horizontal_alignment = 1
 
 [node name="datita" type="Label" parent="PanelContainer2/VBoxContainer" unique_id=1594525698]
 layout_mode = 2
-text = "COmplex and unpredictable, ungovernable and powerful"
+text = "Always looking for adventure, and if there is beer, even better."
 horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="datita2" type="Label" parent="PanelContainer2/VBoxContainer" unique_id=90761245]
 layout_mode = 2
-text = "combos      chaos      capitan del espacio"
+text = "Difficulty I"
 horizontal_alignment = 1
 autowrap_mode = 2
